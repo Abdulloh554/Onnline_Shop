@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛍️</text></svg>">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <link rel="manifest" href="/manifest.json" />
+  <meta name="theme-color" content="#00d2ff" />
+  <link rel="canonical" href="https://onlineshop.com/" />
+  
+  <!-- SEO Meta Tags -->
+  <title>Online Shop | Premium E-commerce Experience</title>
+  <meta name="description" content="Welcome to Online Shop - Your one-stop destination for premium products. Discover the best deals, latest trends, and high-quality items with fast delivery." />
+  <meta name="keywords" content="online shop, e-commerce, shopping, premium products, best deals, trends" />
+  <meta name="author" content="Online Shop Team" />
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://onlineshop.com/" />
+  <meta property="og:title" content="Online Shop | Premium E-commerce Experience" />
+  <meta property="og:description" content="Discover premium products and amazing deals at Online Shop. Fast delivery and high quality guaranteed." />
+  <meta property="og:image" content="/og-image.jpg" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://onlineshop.com/" />
+  <meta property="twitter:title" content="Online Shop | Premium E-commerce Experience" />
+  <meta property="twitter:description" content="Discover premium products and amazing deals at Online Shop. Fast delivery and high quality guaranteed." />
+  <meta property="twitter:image" content="/og-image.jpg" />
+
+  <script>
+    (function() {
+      // Set initial theme
+      var currentTheme = localStorage.getItem("theme") || "light";
+      document.documentElement.className = currentTheme;
+      
+      // Set initial lang
+      var lang = localStorage.getItem("i18nextLng") || (navigator.language ? navigator.language.split("-")[0] : "en");
+      document.documentElement.setAttribute("lang", lang);
+    })();
+  </script>
+</head>
+
+<body class="bg-white dark:bg-gray-900">
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
